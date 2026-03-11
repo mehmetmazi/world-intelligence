@@ -1,7 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  turbopack: {
+    root: __dirname,
+  },
+  serverExternalPackages: ["satellite.js", "ws"],
 };
 
 export default nextConfig;
